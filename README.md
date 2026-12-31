@@ -98,7 +98,7 @@ z administratorem.
 <p>
 W sprawach dotyczących prywatności i ochrony danych skontaktuj się:
 </p>
-<p>E-mail: <strong>[WPISZ SWÓJ ADRES E-MAIL]</strong></p>
+<p>E-mail: <strong>[reptool@mailum.com]</strong></p>
 
 <h2>10. Zmiany polityki prywatności</h2>
 <p>
