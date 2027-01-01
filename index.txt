@@ -1,0 +1,70 @@
+Polityka prywatności RepTool
+Wersja z 2 stycznia 2027 r.
+
+Ulubione i haule zostają w Twoim profilu bez automatycznego terminu usunięcia. Zestawienia zamówień i wydatków nie są wysyłane na serwer RepTool. Jeśli dobrowolnie wyślesz zrzut do analizy AI, przekazujesz wszystko, co widać na obrazie.
+
+Administrator i zakres
+
+Za przetwarzanie danych odpowiada operator RepTool z Litwy. Pytania oraz żądania dotyczące danych kieruj na reptool@mailum.com. Polityka obejmuje rozszerzenie RepTool i obsługujące je usługi serwerowe. Nie obejmuje niezależnej działalności sklepów, agentów.
+
+Co rozszerzenie odczytuje
+
+Na obsługiwanych stronach RepTool analizuje adres otwartej strony, treść, linki, widoczne pola formularzy i zdjęcia potrzebne do rozpoznania ofert, zmiany wyglądu, konwersji linków i obsługi zakupów. Dotyczy to KakoBuy, USFans, CNShopper, LitBuy, OopBuy, MuleBuy, GTBuy, OrientDig, ACBuy, Taobao, Weidian, 1688, Tmall, Yupoo, Reddita i Dokumentów Google. Menu kontekstowe pozwala wybrać obraz do wyszukania.
+
+W centrum KakoBuy historia portfela może pobrać się automatycznie. W USFans samodzielnie rozpoczynasz synchronizację. RepTool może otwierać karty w tle w zalogowanej sesji. Odczytuje numery, daty i zawartość zamówień, warianty, ceny, zwroty, linki, koszty wysyłki, numery i wagę paczek. Statystyki i dopasowanie produktów do pobranego katalogu powstają lokalnie.
+
+Dane w Twojej przeglądarce
+
+Ulubione i haule – Pozostają do ręcznego usunięcia, wyczyszczenia danych rozszerzenia lub odinstalowania. Serwer nie tworzy ich kopii zapasowych.
+
+Zamówienia i statystyki – Historia i zwroty pozostają w profilu bez automatycznego wygasania, do usunięcia danych lub odinstalowania. Synchronizacja może aktualizować wpisy.
+
+Pozostałe zapisy – Ustawienia, szkice, przesyłki, wersja i data decyzji o aktywacji pozostają do zmiany lub usunięcia danych. Lokalny wpis o głosie i losowy identyfikator profilu pozostają do usunięcia danych rozszerzenia.
+
+Dane widzą osoby mające dostęp do profilu. Wyłączenie wtyczki i zmiana konta agenta ich nie kasują. Wyeksportowane pliki usuń osobno. Administrator nie ma zdalnego dostępu do tych zapisów.
+
+RepTool korzysta z pamięci rozszerzenia, localStorage do ustawienia śniegu oraz sessionStorage do kontroli przekierowań w sesji karty. Nie odczytuje bezpośrednio plików cookies. Agenci mogą używać własnych cookies do logowania i rozliczania poleceń. Dostęp do pamięci niewymagany do zamówionej funkcji wymaga wcześniejszego wyboru użytkownika.
+
+Co wysyłamy i jak długo to przechowujemy
+
+Katalog i QC – Katalog i listę zatwierdzonych ofert pobieramy z serwera RepTool. Zdjęcia kontroli jakości (QC) udostępniają agenci zakupowi. RepTool wyświetla je ze strony agenta lub pobiera przez API. W tym drugim przypadku serwer otrzymuje nazwę platformy i numer produktu. O dostępności zdjęć i czasie ich przechowywania u agenta decyduje agent. RepTool nie zbiera zdjęć QC od użytkowników. Obrazy wybrane do wyszukiwania lub śledzenia paczek nie trafiają do galerii QC.
+
+Zdjęcia i Tracking – Porównanie miniatur i odczyt tekstu mogą działać lokalnie. Po osobnym potwierdzeniu obraz trafia przez serwer RepTool do dostawcy AI w celu wyszukania produktu lub oszacowania dostawy. Przy śledzeniu przekazujemy też język. Przed wysłaniem przytnij obraz i ukryj dane adresowe oraz numery zamówień.
+
+Best Batch – Po zgłoszeniu przesyłamy losowy identyfikator profilu, platformę, numer i tytuł oferty. Do wykrywania powtórzeń serwer zapisuje skrót identyfikatora powiązany z ofertą. Po 90 dniach od oddania głosu najbliższe udane uruchomienie zadania czyszczącego usuwa głos i powiązany z nim skrót z aktywnej bazy. Zadanie zaplanowano co godzinę. Dla wcześniejszych głosów bez daty termin biegnie od uruchomienia tej zasady. Odinstalowanie nie usuwa głosu na serwerze.
+
+Moderacja – Po zebraniu trzech aktywnych głosów z różnych profili oferta trafia do oceny moderatora. Same głosy nie przyznają odznaki. Po wygaśnięciu ostatniego głosu usuwamy nierozstrzygnięte zgłoszenie. Decyzję i dane oferty bez powiązania z głosującymi zachowujemy, dopóki oferta jest objęta oceną w katalogu. Zatwierdzony numer oferty służy wyświetlaniu oznaczenia.
+
+Logi techniczne – Adres IP, czas, typ żądania i kod odpowiedzi służą ochronie i diagnostyce. Czas przechowywania logów zależy od konfiguracji rotacji u operatora i dostawcy hostingu. Minutowy licznik zapytań służy ograniczaniu ruchu.
+
+Kopie bezpieczeństwa – Jeżeli głos znalazł się w kopii bazy, może w niej pozostać do zastąpienia lub usunięcia kopii. Termin 90 dni dotyczy aktywnej bazy głosów.
+
+Kontakt – Adres e-mail, wiadomość i załączniki wykorzystujemy do obsługi sprawy. Usuwamy je po jej zamknięciu, chyba że określone dokumenty są konieczne do wypełnienia obowiązku prawnego lub obrony roszczeń. Wtedy zachowujemy je do końca właściwego okresu ustawowego lub rozstrzygnięcia sporu.
+
+Pozostali odbiorcy i przekazywanie danych
+
+Frankfurter otrzymuje kody walut, a przeliczenia kwot wykonuje przeglądarka. Wyświetlenie lub pobranie zdjęcia łączy urządzenie z serwerem obrazu. Przycisk 17TRACK otwiera witrynę bez dołączania numeru paczki. Każdy serwer docelowy widzi adres IP połączenia. Odbiorców samodzielnego eksportu wybierasz Ty.
+
+Po aktywacji RepTool automatycznie dodaje lub zastępuje kod polecający na obsługiwanych stronach produktów i rejestracji. Agent otrzymuje kod xyzrepy w KakoBuy lub 6YTJXA w USFans i może powiązać polecenie z zakupem lub rejestracją. Możemy otrzymać prowizję. RepTool automatycznie wpisuje kod kubi20 w puste pole i wysyła go do KakoBuy w celu odebrania kuponu. Historii zakupów nie sprzedajemy ani nie wykorzystujemy do personalizacji reklam.
+
+Infrastrukturę serwerową obsługuje dostawca hostingu RepTool. Pocztę obsługuje Mailum. Zdjęcia QC udostępniają agenci zakupowi, w tym KakoBuy i USFans. Po potwierdzeniu analizy online przesyłamy obraz do OpenAI przez API (model GPT-4).
+
+OpenAI może przechowywać treść zapytań i odpowiedzi w dziennikach monitorowania nadużyć domyślnie do 30 dni, a dłużej, gdy wymagają tego przepisy lub ochrona przed szkodą. Dodatkowy zapis zależy od funkcji i ustawień API. Zasady przechowywania danych przez OpenAI (https://developers.openai.com/api/docs/guides/your-data). Terminy dotyczące serwerów RepTool nie określają samodzielnie praktyk zewnętrznych usług.
+
+Usługi zewnętrzne mogą wiązać się z przekazaniem danych poza Europejski Obszar Gospodarczy. O informacje o miejscu przetwarzania i kopię stosowanych zabezpieczeń możesz poprosić pod adresem reptool@mailum.com.
+
+Cele, podstawy i dobrowolność
+
+W zakresie niezbędnym do wykonania wybranej usługi, np. sprawdzenia QC, obsługi żądania lub rozpatrzenia reklamacji umownej, stosujemy art. 6 ust. 1 lit. b RODO. Opcjonalna analiza AI i operacje partnerskie wymagające zgody opierają się na art. 6 ust. 1 lit. a. Wykonanie obowiązków prawnych opiera się na lit. c. Ochrona serwera, zapobieganie powtórnym głosom, moderacja, ciągłość działania i obrona roszczeń służą prawnie uzasadnionym interesom administratora zgodnie z lit. f.
+
+Możesz odmówić wysłania obrazu i pozostać przy analizie lokalnej. Bez numeru produktu nie pobierzemy QC, bez identyfikatora nie przyjmiemy głosu, a bez dostępu do historii nie wyliczymy statystyk. Bez akceptacji automatycznej zmiany kodów partnerskich RepTool nie uruchomi się. Wycofanie akceptacji zatrzymuje całe rozszerzenie i nie usuwa zapisanych danych. Dopasowania i szacunki mają charakter informacyjny. Nie podejmujemy na ich podstawie zautomatyzowanych decyzji wywołujących skutki prawne lub podobnie istotne.
+
+Twoje prawa
+
+Możesz żądać dostępu, sprostowania, usunięcia i ograniczenia przetwarzania, a w odpowiednich przypadkach również przeniesienia danych. Możesz wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. Zgodę możesz wycofać w każdej chwili w ustawieniach prywatności lub przez e-mail. Nie wpływa to na zgodność z prawem wcześniejszego przetwarzania. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.
+
+Aby zapytać o głos, podaj link do oferty i datę zgłoszenia, jeśli ją znasz. Do odnalezienia wpisu może być potrzebna weryfikacja z tego samego profilu. Nie wysyłaj haseł, plików cookies ani całej historii zakupów.
+
+RepTool · reptool@mailum.com
+
+
